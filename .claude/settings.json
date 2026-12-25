@@ -9,7 +9,8 @@
     "dev-digest-ai": {
       "source": {
         "source": "github",
-        "repo": "dzaporozhchenko/dev-digest-ai-marketplace"
+        "repo": "dzaporozhchenko/dev-digest-ai-marketplace",
+        "ref": "stable"
       }
     }
   }
